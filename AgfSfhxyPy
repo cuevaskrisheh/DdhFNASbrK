@@ -1,0 +1,31 @@
+```python
+import random
+
+players = ['Alice', 'Bob', 'Charlie', 'David']
+random.shuffle(players)
+
+for player in players:
+    print(f"Player {player} is ready to play!")
+
+chosen_player = random.choice(players)
+print(f"{chosen_player} has been chosen to start the game!")
+
+dice_roll = random.randint(1, 6)
+print(f"The dice rolled a {dice_roll}.")
+
+target_score = random.randrange(10, 101, 10)
+print(f"The target score is {target_score}.")
+
+if dice_roll % 2 == 0:
+    print("Even number rolled!")
+else:
+    print("Odd number rolled!")
+
+letters = ['a', 'b', 'c', 'd', 'e']
+random_letter = random.choice(letters)
+print(f"Random letter: {random_letter}")
+
+nums = [1, 2, 3, 4, 5]
+random.shuffle(nums)
+print(f"Shuffled numbers: {nums}")
+```
